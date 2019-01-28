@@ -6,7 +6,8 @@ Het kruispunt bestaat uit 5 verschillende stoplichten. Vier van deze lopen altij
 De code is erg simpel. Als het programma opstart, dan worden alle groene leds uit gezet, en de rode leds worden aan gezet. Ook worden er twee 'attachInterrupt' commando's uitgevoerd, deze zorgen ervoor dat er een interrupt aan de code toegevoegd word. Deze interrupts zijn constant aan het checken of er een signaal door een pin binnen komt, dit signaal komt dus binnen door een van de knoppen in te drukken.
 
 ### De Interrupts
-Wanneer het programma word opgestart worden er dus twee interrupts toegevoegd aan de code. Met het commando waarmee we de interrupt toe voegen, word gelijk aangegeven welke pin de Interrupt moet checken, hierdoor hoef je dus geen digitalRead commando te gebruiken.
+Wanneer het programma word opgestart worden er dus twee interrupts toegevoegd aan de code. Met het commando waarmee we de interrupt toe voegen, word gelijk aangegeven welke pin de Interrupt moet checken, hierdoor hoef je dus geen digitalRead commando te gebruiken. 
+Als de interrupt een Input van de aangegeven pin detecteert, word een variabele naar 1 omgezet. Van deze variabele maakt de loop gebruik, en kan de loop zo zien of er een knop ingedrukt is.
 
 ### De loop
 

@@ -18,4 +18,5 @@ Aan het einde van de loop zit er nog een if-else commando, en deze checkt of het
 
 ## pinout van de stoplichten
 [pinout stoplichten](https://raw.githubusercontent.com/Alberdingk-Thijm-College/4-vwo-arduino-2018-2019-sweder-thijmen/master/vwo4%20stoplichten%20pinout%20Tijmen%20%26%20Sweder.png)
+
 toen we de pinout maakten probeerden we het zo mooi mogelijk te maken zodat het niet alle draden door elkaar gaan en je niet meer weet welke draad waar naartoe gaat, daarom zijn de draden buiten het breadbord gemaakt. Ook de draadkleuren hebben we geordend,  de rode Ledjes hebben rode draden en de groenen Ledjes hebben groene draden, de draden voor de knoppen zijn blauw en de stroomaanvoer is geel en de aarding is oranje. Zo vonden wij dat het draden makkelijker uit elkaar te houden zijn.

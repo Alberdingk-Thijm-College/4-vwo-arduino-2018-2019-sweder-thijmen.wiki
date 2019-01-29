@@ -11,4 +11,8 @@ Als de interrupt een Input van de aangegeven pin detecteert, word een variabele 
 
 ### De loop
 In de loop worden alle 4 stoplichten geschakeld. De boven gedefinieerde stoplichten gaan als eerste aan, daarna de rechter stoplichten, dan de onderste stoplichten, en als laatste de linker stoplichten.
+ 
+Tussen elke schakeling van stoplichten zit er een if-else commando dat kijkt of het 'busRequest' variabele 1 is. Als het busRequest variabele 1 is dan word de busCycle geactiveerd, en worden alle stoplichten uitgeschakeld, en word het onderste stoplicht op groen gezet zodat de bus door kan rijden. Daarna word busRequest word op 0 gezet en gaat de stoplicht-cyclus weer verder.
+
+Aan het einde van de loop zit er nog een if-else commando, en deze checkt of het 'walkRequest' variabele 1 is, als deze 1 is dan word de walkCycle uitgevoerd. In deze cycle word het aparte voetgangersstoplicht op groen gezet, en daarna weer uit. Als deze volledige cycle uitgevoerd is word walkRequest weer op 0 gezet en begint de loop weer opnieuw.
 

@@ -16,3 +16,4 @@ Tussen elke schakeling van stoplichten zit er een if-else commando dat kijkt of 
 
 Aan het einde van de loop zit er nog een if-else commando, en deze checkt of het 'walkRequest' variabele 1 is, als deze 1 is dan word de walkCycle uitgevoerd. In deze cycle word het aparte voetgangersstoplicht op groen gezet, en daarna weer uit. Als deze volledige cycle uitgevoerd is word walkRequest weer op 0 gezet en begint de loop weer opnieuw.
 
+## pinout van de stoplichten

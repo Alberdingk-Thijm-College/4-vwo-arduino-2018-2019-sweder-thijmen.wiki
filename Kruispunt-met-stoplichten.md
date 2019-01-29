@@ -10,5 +10,5 @@ Wanneer het programma word opgestart worden er dus twee interrupts toegevoegd aa
 Als de interrupt een Input van de aangegeven pin detecteert, word een variabele naar 1 omgezet. Van deze variabele maakt de loop gebruik, en kan de loop zo zien of er een knop ingedrukt is.
 
 ### De loop
-In de loop worden alle 4 stoplichten geschakeld. 
+In de loop worden alle 4 stoplichten geschakeld. De boven gedefinieerde stoplichten gaan als eerste aan, daarna de rechter stoplichten, dan de onderste stoplichten, en als laatste de linker stoplichten.
 

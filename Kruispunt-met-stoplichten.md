@@ -1,5 +1,5 @@
 # Het Kruispunt
-Het kruispunt bestaat uit 5 verschillende stoplichten. Vier van deze lopen altijd in een loop. Ook zijn er twee knoppen, eentje is voor de voetgangers, en eentje is voor de buslijn. Als de knop voor de buslijn ingedrukt word, word de loop gelijk gestopt, en het onderste stoplicht wordt op groen gezet. Dit betekent dat de bus van boven aan komt, en rechtdoor kan rijden. Als de knop voor de voetgangers ingedrukt wordt, dan wacht het programma totdat de loop van de normale stoplichten compleet voorbij is, en pauzeert daarna de loop, om zo het voetgangers stoplicht aan te zetten. Hierna gaat de loop weer verder bij het begin
+Het kruispunt bestaat uit 5 verschillende stoplichten. Vier van deze lopen altijd in een loop. Ook zijn er twee knoppen, eentje is voor de voetgangers, en eentje is voor de buslijn. Als de knop voor de buslijn ingedrukt word, word de loop gelijk gestopt, en het onderste stoplicht wordt op groen gezet. Dit betekent dat de bus van boven aan komt, en rechtdoor kan rijden, nadat het buslicht op rood is gaat de loop verder waar het was. Als de knop voor de voetgangers ingedrukt wordt, dan wacht het programma totdat de loop van de normale stoplichten compleet voorbij is, en pauzeert daarna de loop, om zo het voetgangers stoplicht aan te zetten. Hierna gaat de loop weer verder bij het begin
 
 ## De code
 ### Het opstarten
